@@ -8,7 +8,7 @@
   "status": "accepted",
   "origin": "extension-pack",
   "summary": "Defines how canonical performance evidence supports search governance.",
-  "body": "## Requirements\n\n- Reference canonical metric IDs, versions, sampling, and evidence.\n- Keep field evidence distinct from derived tooling scores.\n- Express search consequences without redefining metric algorithms.",
+  "body": "## Requirements\n\n- Reference canonical metric IDs, versions, sampling, and evidence.\n- Keep field evidence distinct from derived tooling scores.\n- Express search consequences without redefining metric algorithms.\n- Record deployment repository and revision, canonical production origin and route family, verification time, exact validation profile revision, HTTP and initial/rendered HTML results, and representative Google live test links.\n- Keep feature errors and warnings, sitemap submission and read status, indexed result status, ordinary query impressions, and generative AI page impressions as distinct observations with reporting windows.\n- Record field exceptions separately with source or content owner and disposition. A live test does not establish indexing or appearance.",
   "decision_date": "2026-08-10",
   "references": [
     "https://developers.google.com/search/docs/appearance/core-web-vitals"
